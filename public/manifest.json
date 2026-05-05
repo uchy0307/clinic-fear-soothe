@@ -1,0 +1,16 @@
+{
+  "name": "予防接種・歯医者の恐怖整理",
+  "short_name": "予接歯医者",
+  "description": "怖さに寄り添う",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf6ef",
+  "theme_color": "#c87a3a",
+  "orientation": "portrait",
+  "lang": "ja",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
